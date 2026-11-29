@@ -114,6 +114,8 @@ I will use this section to document my daily coding practice and GitHub updates.
 | Day33|Longest Substring Without Repeating Characters.| ✅ Completed     |
 | Day34|Linear Search.| ✅ Completed     |
 | Day35|Binary Search.| ✅ Completed     |
+| Day36|Find First and Last Occurrence.| ✅ Completed     |
+
 
 
 As I complete new implementations, I will update this table to maintain a record of my consistency and progress.
