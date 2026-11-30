@@ -115,6 +115,8 @@ I will use this section to document my daily coding practice and GitHub updates.
 | Day34|Linear Search.| ✅ Completed     |
 | Day35|Binary Search.| ✅ Completed     |
 | Day36|Find First and Last Occurrence.| ✅ Completed     |
+| Day37|Search in a Rotated Sorted Array.| ✅ Completed     |
+
 
 
 
