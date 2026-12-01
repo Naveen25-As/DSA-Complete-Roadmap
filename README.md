@@ -116,6 +116,7 @@ I will use this section to document my daily coding practice and GitHub updates.
 | Day35|Binary Search.| ✅ Completed     |
 | Day36|Find First and Last Occurrence.| ✅ Completed     |
 | Day37|Search in a Rotated Sorted Array.| ✅ Completed     |
+| Day38|Book Allocation Problem Using Binary Search on Answer.| ✅ Completed     |
 
 
 
