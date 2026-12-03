@@ -118,6 +118,7 @@ I will use this section to document my daily coding practice and GitHub updates.
 | Day37|Search in a Rotated Sorted Array.| ✅ Completed     |
 | Day38|Book Allocation Problem Using Binary Search on Answer.| ✅ Completed     |
 | Day39|Bubble Sort.| ✅ Completed     |
+| Day40|SelectionSort.| ✅ Completed     |
 
 
 
