@@ -121,6 +121,8 @@ I will use this section to document my daily coding practice and GitHub updates.
 | Day40|Selection Sort.| ✅ Completed     |
 | Day41|Insertion Sort.| ✅ Completed     |
 | Day42|Merge Sort.| ✅ Completed     |
+| Day43|Quick Sort.| ✅ Completed     |
+
 
 
 
