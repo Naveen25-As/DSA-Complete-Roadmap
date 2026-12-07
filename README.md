@@ -122,6 +122,7 @@ I will use this section to document my daily coding practice and GitHub updates.
 | Day41|Insertion Sort.| ✅ Completed     |
 | Day42|Merge Sort.| ✅ Completed     |
 | Day43|Quick Sort.| ✅ Completed     |
+| Day44|Counting Sort.| ✅ Completed     |
 
 
 
