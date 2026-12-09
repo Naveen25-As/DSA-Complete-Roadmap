@@ -124,6 +124,7 @@ I will use this section to document my daily coding practice and GitHub updates.
 | Day43|Quick Sort.| ✅ Completed     |
 | Day44|Counting Sort.| ✅ Completed     |
 | Day45|Heap Sort.| ✅ Completed     |
+| Day46|Factorial Using Recursion.| ✅ Completed     |
 
 As I complete new implementations, I will update this table to maintain a record of my consistency and progress.
 
