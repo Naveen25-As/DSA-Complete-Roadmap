@@ -127,6 +127,7 @@ I will use this section to document my daily coding practice and GitHub updates.
 | Day46|Factorial Using Recursion.| ✅ Completed     |
 | Day47|Fibonacci Series Using Recursion.| ✅ Completed     |
 | Day48|Sum of Digits Using Recursion.| ✅ Completed     |
+| Day49|Reverse a String Using Recursion.| ✅ Completed     |
 
 As I complete new implementations, I will update this table to maintain a record of my consistency and progress.
 
