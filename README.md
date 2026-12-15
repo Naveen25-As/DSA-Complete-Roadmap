@@ -130,6 +130,8 @@ I will use this section to document my daily coding practice and GitHub updates.
 | Day49|Reverse a String Using Recursion.| ✅ Completed     |
 | Day50|Generate All Subsets Using Recursion.| ✅ Completed     |
 | Day51|Generate All Permutations Using Recursion.| ✅ Completed     |
+| Day52|Frequency Counter Using Hash Map.| ✅ Completed     |
+
 
 
 As I complete new implementations, I will update this table to maintain a record of my consistency and progress.
