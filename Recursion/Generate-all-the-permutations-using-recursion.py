@@ -6,20 +6,16 @@ def generate_permutations(arr):
 
     def backtrack(start):
 
-        # Base case
         if start == len(arr):
             result.append(arr.copy())
             return
 
         for i in range(start, len(arr)):
 
-            # Choose an element
             arr[start], arr[i] = arr[i], arr[start]
 
-            # Explore the remaining positions
             backtrack(start + 1)
 
-            # Undo the choice
             arr[start], arr[i] = arr[i], arr[start]
 
     backtrack(0)
