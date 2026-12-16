@@ -131,6 +131,7 @@ I will use this section to document my daily coding practice and GitHub updates.
 | Day50|Generate All Subsets Using Recursion.| ✅ Completed     |
 | Day51|Generate All Permutations Using Recursion.| ✅ Completed     |
 | Day52|Frequency Counter Using Hash Map.| ✅ Completed     |
+| Day53|Two Sum Using Hash Map.| ✅ Completed     |
 
 
 
