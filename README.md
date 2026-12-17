@@ -132,6 +132,7 @@ I will use this section to document my daily coding practice and GitHub updates.
 | Day51|Generate All Permutations Using Recursion.| ✅ Completed     |
 | Day52|Frequency Counter Using Hash Map.| ✅ Completed     |
 | Day53|Two Sum Using Hash Map.| ✅ Completed     |
+| Day54|Find Duplicate Elements Using Hash Set.| ✅ Completed     |
 
 
 
