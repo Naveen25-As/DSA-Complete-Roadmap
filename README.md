@@ -134,6 +134,7 @@ I will use this section to document my daily coding practice and GitHub updates.
 | Day53|Two Sum Using Hash Map.| ✅ Completed     |
 | Day54|Find Duplicate Elements Using Hash Set.| ✅ Completed     |
 | Day55|Intersection of Two Arrays.| ✅ Completed     |
+| Day56|Longest Consecutive Sequence.| ✅ Completed     |
 
 
 
