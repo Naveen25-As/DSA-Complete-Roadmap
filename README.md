@@ -135,6 +135,7 @@ I will use this section to document my daily coding practice and GitHub updates.
 | Day54|Find Duplicate Elements Using Hash Set.| ✅ Completed     |
 | Day55|Intersection of Two Arrays.| ✅ Completed     |
 | Day56|Longest Consecutive Sequence.| ✅ Completed     |
+| Day57|Basic Hashing Programs.| ✅ Completed     |
 
 
 
