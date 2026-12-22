@@ -137,6 +137,7 @@ I will use this section to document my daily coding practice and GitHub updates.
 | Day56|Longest Consecutive Sequence.| ✅ Completed     |
 | Day57|Basic Hashing Programs.| ✅ Completed     |
 | Day58|Hashing with Collision Handling.| ✅ Completed     |
+| Day59|Quadratic Probing Program.| ✅ Completed     |
 
 
 
