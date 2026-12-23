@@ -138,6 +138,7 @@ I will use this section to document my daily coding practice and GitHub updates.
 | Day57|Basic Hashing Programs.| ✅ Completed     |
 | Day58|Hashing with Collision Handling.| ✅ Completed     |
 | Day59|Quadratic Probing Program.| ✅ Completed     |
+| Day60|Singly Linked list.| ✅ Completed     |
 
 
 
