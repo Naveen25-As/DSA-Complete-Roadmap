@@ -142,6 +142,8 @@ I will use this section to document my daily coding practice and GitHub updates.
 | Day61|Insert node.| ✅ Completed     |
 | Day62|Delete node.| ✅ Completed     |
 | Day63|Reverse linked list.| ✅ Completed     |
+| Day64|Detect Cycle.| ✅ Completed     |
+
 
 
 
