@@ -147,6 +147,7 @@ I will use this section to document my daily coding practice and GitHub updates.
 | Day66|Merge two sorted linked lists into one sorted linked list.| ✅ Completed     |
 | Day67|Implement a stack using a Python list.| ✅ Completed     |
 | Day68|Implement a queue using collections.deque.| ✅ Completed     |
+| Day69|Check whether parentheses are balanced using a stack.| ✅ Completed     |
 
 
 
