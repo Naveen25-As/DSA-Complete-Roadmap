@@ -148,7 +148,7 @@ I will use this section to document my daily coding practice and GitHub updates.
 | Day67|Implement a stack using a Python list.| ✅ Completed     |
 | Day68|Implement a queue using collections.deque.| ✅ Completed     |
 | Day69|Check whether parentheses are balanced using a stack.| ✅ Completed     |
-
+| Day70|Find the next greater element for every element using a monotonic stack.| ✅ Completed     |
 
 
 
